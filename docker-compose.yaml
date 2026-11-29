@@ -7,6 +7,7 @@ services:
       POSTGRES_USER: lavka
       POSTGRES_PASSWORD: lavka
     ports:
+      # published for running the app from the IDE and for psql; the app container uses the internal network
       - "5432:5432"
     volumes:
       - postgres-data:/var/lib/postgresql
